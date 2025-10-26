@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399404601711",
+    "project_id": "duel-expense",
+    "storage_bucket": "duel-expense.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399404601711:android:f71eb654bc22f21d60189a",
+        "android_client_info": {
+          "package_name": "com.example.expense_duel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOE53iZADrSBrr-tYTYusfPtxCfznI3dY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
